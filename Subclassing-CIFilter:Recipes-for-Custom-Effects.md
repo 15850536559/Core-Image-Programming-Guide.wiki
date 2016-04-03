@@ -1,0 +1,1 @@
+## Subclassing CIFilter:Recipes for Custom Effects
